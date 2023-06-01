@@ -1,15 +1,19 @@
 ## **Crime Data Analysis in Atlanta**
+
 This project is an analysis of crime data in Atlanta, Georgia. The goal of this project is to provide insights into crime patterns and trends in the city, using data from the Atlanta Police Department.
 
 **Getting Started**
+
 To run this project, you will need to have Jupyter Notebook installed on your local machine. You can download and install Anaconda, which includes Jupyter Notebook, from the following link: https://www.anaconda.com/products/individual
 
 Once you have Jupyter Notebook installed, you can download the project files from the GitHub repository at https://github.com/omarhossam214/atlabta.git
 
 **Data Source**
+
 The data used in this analysis was obtained from the Atlanta Police Department's Open Data Portal, which provides access to a wide range of crime data from 2009 to the present. The data is provided in CSV format, and includes information about the type of crime, the location, the date and time, and other relevant details.
 
 **Analysis**
+
 The analysis of the crime data in Atlanta includes the following steps:
 
 Data Cleaning: The data was cleaned and preprocessed to remove any missing or erroneous values, and to convert the date and time information into a format that can be analyzed.
@@ -26,6 +30,7 @@ In order to divide Atlanta into safe and danger zones, we used the HDBSCAN clust
 We used the HDBSCAN outliers detector to determine which area has low crime density and identified these as safe zones. We used the remaining areas as danger zones. The resulting map shows the safe and danger zones in Atlanta.
 
 **Results**
+
 The analysis of the crime data in Atlanta revealed several interesting insights, including:
 
 The overall crime rate in Atlanta has been decreasing over the past few years, but there are still areas of the city with high crime rates.
@@ -34,4 +39,5 @@ Crime rates tend to be higher in the summer months, and lower in the winter mont
 Certain areas of the city, particularly in the downtown and midtown areas, have higher crime rates than others.
 
 **Conclusion**
+
 This analysis provides valuable insights into crime patterns and trends in Atlanta, and can be used to inform policy decisions and resource allocation for law enforcement agencies in the city. Further analysis could include exploring the relationship between crime rates and socioeconomic factors, as well as the effectiveness of different policing strategies in reducing crime rates.
