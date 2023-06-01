@@ -25,6 +25,7 @@ Crime Trends Analysis: The data was analyzed to identify trends in crime over ti
 Geospatial Analysis: The data was also analyzed geospatially to identify crime hotspots and patterns in different areas of the city. This included creating heat maps and using clustering algorithms to identify areas with high crime rates.
 
 **Clustering Atlanta into Safe and Danger Zones**
+
 In order to divide Atlanta into safe and danger zones, we used the HDBSCAN clustering model. HDBSCAN is a density-based clustering algorithm that identifies clusters of arbitrary shape in a dataset. It works by calculating the density of points in the dataset based on a distance metric and clustering points that are close together into "clumps." HDBSCAN is advantageous over other clustering algorithms because it does not require the user to pre-specify the number of clusters, and can identify clusters of arbitrary shape. It can also detect outliers in the dataset, which is useful for identifying points that are not part of any cluster.
 
 We used the HDBSCAN outliers detector to determine which area has low crime density and identified these as safe zones. We used the remaining areas as danger zones. The resulting map shows the safe and danger zones in Atlanta.
